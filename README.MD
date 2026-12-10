@@ -69,36 +69,3 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=SamOmns&theme=tokyonight" alt="SamOmns Streak" />
 </p>
-
----
-
-### 💻 `whoami.cpp`
-
-```cpp
-#include <iostream>
-#include <vector>
-#include <string>
-
-class SystemsEngineer {
-public:
-    std::string name = "Samuel Cogollo (SamOmns)";
-    std::string role = "Estudiante de Ingeniería de Sistemas | Data Science & Bases de Datos";
-    std::string university = "Universidad de Cartagena";
-    std::vector<std::string> languages = {"Python", "SQL", "Java", "C", "C++"};
-    std::vector<std::string> focus = {
-        "Machine Learning & EDA (GCI World - UTokyo)",
-        "PostgreSQL & Diseño Relacional (BCNF)",
-        "Soporte Técnico Operativo & Biometría"
-    };
-
-    void getStatus() {
-        std::cout << "Compilando conocimientos, modelando datos y construyendo el futuro...\n";
-    }
-};
-
-int main() {
-    SystemsEngineer dev;
-    dev.getStatus();
-    return 0;
-}
-```
