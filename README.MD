@@ -13,27 +13,13 @@
 
 ### 👨‍💻 Sobre Mí (About Me)
 
-🎓 **Estudiante de Ingeniería de Sistemas** en la **Universidad de Cartagena** (Cartagena de Indias, Colombia) con formación internacional en **Ciencia de Datos e Inteligencia Artificial (GCI World 2026 — University of Tokyo, Matsuo Lab)**. Enfocado en el desarrollo de software estructurado, análisis de datos, modelado predictivo y diseño de bases de datos relacionales, además de fundamentos de programación de bajo y mediano nivel.
+🎓 **Estudiante de Ingeniería de Sistemas** enfocado en el desarrollo de software estructurado, programación de bajo y mediano nivel, y estructuras de datos eficientes.
 
-- ⚙️ **Áreas de interés:** Ciencia de Datos y Machine Learning, Bases de Datos Relacionales (PostgreSQL), Algoritmos y Estructuras de Datos, POO y Arquitectura de Computadores.
-- 💡 **Lenguajes principales:** Python, SQL, Java, C, C++.
-- 🗳️ **Experiencia operativa y técnica:** **Operario de Biometría** en la **Registraduría Nacional del Estado Civil** (1.ª y 2.ª vuelta presidencial), combinando soporte técnico en campo con tabletas y verificación biométrica, logística, resguardo de equipos y atención ciudadana.
-- 🛠️ **Actualmente:** Construyendo soluciones en **Python + PostgreSQL**, modelos predictivos orientados a negocio y proyectos de algoritmos y estructuras de datos.
-- 🎯 **Meta actual:** Consolidar habilidades en Ciencia de Datos, ingeniería de backend, optimización de código y sistemas escalables.
-- 🌐 **Idiomas:** Español (Nativo) · Inglés (Intermedio / Técnico).
-
----
-
-### 💼 Experiencia y Proyectos Destacados
-
-- 🗳️ **Operario de Biometría — Registraduría Nacional del Estado Civil** *(Elecciones Presidenciales · 1.ª y 2.ª Vuelta)*
-  Rol mixto de operación biométrica, soporte técnico y logística: asistencia técnica a compañeros ante fallas en verificación biométrica y uso de tabletas, control de orden y movilidad en el puesto de votación, orientación a votantes y líderes de grupo, y traslado/resguardo seguro de los equipos biométricos.
-
-- 📊 **Modelo Predictivo de Retención (Churn) y Propuesta PoC — GCI World (University of Tokyo)** *(2026)*
-  EDA, ingeniería de características y modelado supervisado en **Python** (`scikit-learn`, `LightGBM`, `XGBoost`) sobre 100,000 registros de telecomunicaciones (`0.7053 ROC-AUC`, ensamble LGBM+XGB) con priorización de retención por *Expected Revenue at Risk (ERaR)*.
-
-- 🗄️ **Sistema de Gestión Operativa e Inventarios para Restaurante — Universidad de Cartagena** *(2026)*
-  Modelado Entidad-Relación y normalización completa hasta **BCNF** implementado en **PostgreSQL** (`FK`, `CHECK`, vistas, secuencias, índices y transacciones) integrado con aplicación en **Python**.
+- ⚙️ **Áreas de interés:** Arquitectura de computadores, POO (Programación Orientada a Objetos), gestión de memoria y algoritmos.
+- 💡 **Lenguajes principales:** Java, C, C++.
+- 🛠️ **Actualmente:** Desarrollando ejercicios y proyectos de algoritmos, lógica y estructuras en C++ y Java.
+- 🎯 **Meta actual:** Dominar conceptos avanzados de optimización de código, patrones de diseño y sistemas distribuidos.
+- 🌐 **Idioma:** Español (Nativo) / Inglés.
 
 ---
 
